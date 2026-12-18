@@ -1,0 +1,5 @@
+node_modules
+dist
+test-e2e.mjs
+*.local
+test-mobile.mjs

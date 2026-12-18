@@ -1,0 +1,12 @@
+{
+  "name": "网页版剪映 · 全基础功能版",
+  "short_name": "网页剪映",
+  "description": "纯前端、零成本、无 AI 的本地视频剪辑",
+  "start_url": "/web-jianying/",
+  "scope": "/web-jianying/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0b0c0e",
+  "theme_color": "#0b0c0e",
+  "icons": [{ "src": "/web-jianying/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

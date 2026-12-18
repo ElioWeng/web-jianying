@@ -1,0 +1,15 @@
+@tailwind base; @tailwind components; @tailwind utilities;
+* { -webkit-tap-highlight-color: transparent; }
+html, body, #root { height: 100%; }
+body { background:#0b0c0e; color:#f2f3f5; font-family:"PingFang SC","Microsoft YaHei",system-ui,sans-serif; overscroll-behavior:none; }
+button { touch-action: manipulation; }
+.no-scrollbar::-webkit-scrollbar{display:none} .no-scrollbar{scrollbar-width:none}
+.tl-scroll::-webkit-scrollbar{height:6px} .tl-scroll::-webkit-scrollbar-thumb{background:#333842;border-radius:3px}
+input[type=range]{ -webkit-appearance:none; appearance:none; height:28px; background:transparent; width:100%; }
+input[type=range]::-webkit-slider-runnable-track{height:4px;background:#2c3038;border-radius:2px}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;margin-top:-9px;border-radius:50%;background:#00E5FF;border:2px solid #062a30}
+input[type=range]::-moz-range-track{height:4px;background:#2c3038;border-radius:2px}
+input[type=range]::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#00E5FF;border:2px solid #062a30}
+input[type=color]{width:44px;height:36px;border:none;background:transparent;padding:0}
+select,input,textarea{background:#1d2026;border:1px solid #2c3038;border-radius:8px;padding:8px 10px;color:#f2f3f5;min-height:40px}
+.clip-el{touch-action:none;user-select:none;-webkit-user-select:none}
